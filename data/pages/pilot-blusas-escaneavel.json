@@ -1,0 +1,228 @@
+{
+  "id": "pilot-blusas-escaneavel",
+  "slug": "blusas-escaneavel",
+  "name": "Blusas Escaneável - Página Piloto",
+  "status": "active",
+  "meta": {
+    "title": "Blusas Escaneável | Moda com QR Code inteligente",
+    "description": "Camisetas e blusas com QR code embutido. Atualize o link quando quiser, sem reimprimir. Tecnologia Escaneável.",
+    "lang": "pt-BR"
+  },
+  "theme": {
+    "primaryColor": "#6366f1",
+    "secondaryColor": "#f59e0b",
+    "backgroundColor": "#ffffff",
+    "surfaceColor": "#f8fafc",
+    "textColor": "#0f172a",
+    "accentColor": "#06b6d4",
+    "fontFamily": "inter",
+    "borderRadius": "lg"
+  },
+  "sections": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "visible": true,
+      "paddingY": "xl",
+      "badge": "Novo ✦ Edição Exclusiva",
+      "headline": "Sua blusa com um QR Code que nunca fica desatualizado",
+      "subheadline": "Tecnologia Escaneável embutida em cada peça. Atualize o destino do código quando quiser — sem reimprimir, sem recomprar. Um link permanente que evolui com você.",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80",
+        "alt": "Modelo vestindo blusa Escaneável com QR code",
+        "width": 600,
+        "height": 700
+      },
+      "layout": "image-right",
+      "ctaButton": {
+        "text": "Ver coleção",
+        "href": "#produtos",
+        "variant": "primary",
+        "size": "lg"
+      },
+      "secondaryButton": {
+        "text": "Como funciona",
+        "href": "#como-funciona",
+        "variant": "outline",
+        "size": "lg"
+      }
+    },
+    {
+      "id": "how-it-works-1",
+      "type": "how-it-works",
+      "visible": true,
+      "paddingY": "xl",
+      "background": "#f8fafc",
+      "headline": "Como funciona a tecnologia Escaneável",
+      "subheadline": "Três passos simples para um QR code que dura para sempre",
+      "steps": [
+        {
+          "id": "step-1",
+          "icon": "ShoppingBag",
+          "title": "Compre a blusa",
+          "description": "Cada peça vem com um QR code único, embutido discretamente no tecido ou etiqueta. É seu para sempre."
+        },
+        {
+          "id": "step-2",
+          "icon": "Smartphone",
+          "title": "Escaneie e ative",
+          "description": "Ao escanear pela primeira vez, você reivindica o QR code. Defina para onde ele aponta: seu Instagram, portfólio, loja, link de pagamento, o que quiser."
+        },
+        {
+          "id": "step-3",
+          "icon": "RefreshCw",
+          "title": "Atualize quando quiser",
+          "description": "Mudou de trabalho? Lançou um projeto novo? Sem problema. Troque o destino do QR a qualquer momento pelo app — o código impresso continua o mesmo."
+        }
+      ]
+    },
+    {
+      "id": "products-1",
+      "type": "products",
+      "visible": true,
+      "paddingY": "xl",
+      "headline": "Coleção Escaneável",
+      "subheadline": "Cada peça é única. Cada QR é seu.",
+      "products": [
+        {
+          "id": "prod-1",
+          "name": "Blusa Clássica Branca",
+          "description": "100% algodão premium, corte regular. QR code bordado em relevo discreto na manga. Disponível nos tamanhos P, M, G e GG.",
+          "price": 149.90,
+          "comparePrice": 189.90,
+          "badge": "Mais vendida",
+          "images": [
+            {
+              "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80",
+              "alt": "Blusa Escaneável Clássica Branca"
+            }
+          ],
+          "ctaButton": {
+            "text": "Comprar agora",
+            "href": "#",
+            "variant": "primary",
+            "size": "md"
+          }
+        },
+        {
+          "id": "prod-2",
+          "name": "Blusa Preta Premium",
+          "description": "Tecido modal ultra suave, corte slim. QR code em patch emborrachado aplicado na barra frontal. Exclusiva e minimalista.",
+          "price": 169.90,
+          "comparePrice": 219.90,
+          "badge": "Exclusiva",
+          "images": [
+            {
+              "src": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&q=80",
+              "alt": "Blusa Escaneável Preta Premium"
+            }
+          ],
+          "ctaButton": {
+            "text": "Comprar agora",
+            "href": "#",
+            "variant": "primary",
+            "size": "md"
+          }
+        },
+        {
+          "id": "prod-3",
+          "name": "Blusa Tie-Dye Colorida",
+          "description": "Edição especial com tingimento manual. Cada peça é literalmente única. QR code em plaquinha metálica dourada costurada na gola.",
+          "price": 189.90,
+          "comparePrice": 249.90,
+          "badge": "Edição limitada",
+          "images": [
+            {
+              "src": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=400&q=80",
+              "alt": "Blusa Escaneável Tie-Dye"
+            }
+          ],
+          "ctaButton": {
+            "text": "Comprar agora",
+            "href": "#",
+            "variant": "primary",
+            "size": "md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "testimonials-1",
+      "type": "testimonials",
+      "visible": true,
+      "paddingY": "xl",
+      "background": "#f8fafc",
+      "headline": "Quem já usa a Escaneável",
+      "subheadline": "Designers, criadores e empreendedores que transformaram sua blusa em um canal de conexão",
+      "testimonials": [
+        {
+          "id": "t1",
+          "author": "Marina Costa",
+          "role": "Designer de interiores",
+          "text": "Uso a blusa em todas as visitas a clientes. Quando alguém pergunta meu contato, só mostro o QR. Já virei meu Instagram, meu portfólio e meu link de WhatsApp nos últimos 6 meses — a blusa continua a mesma.",
+          "rating": 5
+        },
+        {
+          "id": "t2",
+          "author": "Rafael Mendes",
+          "role": "Empreendedor digital",
+          "text": "Tenho uma blusa preta que uso pra networking em eventos. O QR já levou pessoas pro meu LinkedIn, pro meu curso online e agora pro meu podcast. Cada campanha nova, eu só troco o link.",
+          "rating": 5
+        },
+        {
+          "id": "t3",
+          "author": "Juliana Ferreira",
+          "role": "Fotógrafa",
+          "text": "A ideia de ter um QR que nunca fica obsoleto me vendeu na hora. Mudei de domínio duas vezes desde que comprei a blusa. Nunca precisei reimprimir nada.",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "visible": true,
+      "paddingY": "xl",
+      "headline": "Dúvidas frequentes",
+      "items": [
+        {
+          "id": "faq-1",
+          "question": "O QR code lava junto com a roupa?",
+          "answer": "Sim! O QR code é parte permanente da peça, seja bordado, patch emborrachado ou plaquinha metálica. Pode lavar normalmente seguindo as instruções da etiqueta."
+        },
+        {
+          "id": "faq-2",
+          "question": "Posso mudar o link do QR quantas vezes quiser?",
+          "answer": "Sim, ilimitadamente. Você acessa o app Escaneável, e muda o destino do QR quando quiser. O código impresso na blusa nunca muda — só o destino."
+        },
+        {
+          "id": "faq-3",
+          "question": "Preciso criar uma conta para ativar?",
+          "answer": "Sim, você precisa criar uma conta gratuita no app Escaneável para reivindicar e gerenciar seu QR code. O processo leva menos de 2 minutos."
+        },
+        {
+          "id": "faq-4",
+          "question": "Qual é o prazo de entrega?",
+          "answer": "Enviamos em até 3 dias úteis após a confirmação do pagamento. Frete grátis para todo o Brasil em compras acima de R$200."
+        }
+      ]
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "visible": true,
+      "paddingY": "xl",
+      "headline": "Sua identidade digital começa aqui",
+      "subheadline": "Compre uma vez. Atualize para sempre. Cada blusa é um canal de comunicação permanente com quem encontrar você.",
+      "backgroundVariant": "gradient",
+      "ctaButton": {
+        "text": "Ver toda a coleção",
+        "href": "#produtos",
+        "variant": "primary",
+        "size": "lg"
+      }
+    }
+  ],
+  "createdAt": "2026-03-22T00:00:00.000Z",
+  "updatedAt": "2026-03-22T00:00:00.000Z"
+}
